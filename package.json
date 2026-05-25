@@ -1,0 +1,39 @@
+{
+  "name": "data-heroes",
+  "version": "1.0.0",
+  "description": "Notification Preferences Service",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx scripts/bootstrap.ts && tsx watch src/index.ts",
+    "start": "tsx scripts/bootstrap.ts && tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:bootstrap": "tsx scripts/bootstrap.ts",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:seed": "tsx scripts/seed.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "luxon": "^3.7.2",
+    "pg": "^8.21.0",
+    "pino": "^10.3.1",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/luxon": "^3.7.1",
+    "@types/node": "^25.9.1",
+    "@types/pg": "^8.20.0",
+    "@types/supertest": "^7.2.0",
+    "@types/swagger-ui-express": "^4.1.8",
+    "supertest": "^7.2.2",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.7"
+  }
+}
